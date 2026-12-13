@@ -694,6 +694,10 @@ tr:hover td { background: rgba(247, 245, 240, 0.6); }
   color: #FFFFFF;
 }
 
+.mobile-bottom-bar {
+  display: none;
+}
+
 @media (max-width: 1024px) {
   .hero-grid, .grid-4, .footer-grid { grid-template-columns: repeat(2, 1fr); }
   .hero-grid { grid-template-columns: 1fr; }
@@ -752,6 +756,44 @@ tr:hover td { background: rgba(247, 245, 240, 0.6); }
   .cta-banner { padding: 36px 24px; }
   .floating-actions {
     right: 16px;
-    bottom: 16px;
+    bottom: 74px;
+  }
+  .desktop-only-fab {
+    display: none;
+  }
+  body {
+    padding-bottom: 58px;
+  }
+  .mobile-bottom-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 58px;
+    z-index: 1600;
+    box-shadow: 0 -4px 20px rgba(16, 44, 59, 0.18);
+    border-top: 1px solid rgba(196, 154, 85, 0.35);
+  }
+  .mobile-bar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+  .mobile-bar-call {
+    background: var(--primary);
+    color: #FFFFFF;
+  }
+  .mobile-bar-call svg {
+    color: var(--secondary);
+  }
+  .mobile-bar-wa {
+    background: #25D366;
+    color: #FFFFFF;
   }
 }
