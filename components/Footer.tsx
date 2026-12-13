@@ -19,12 +19,12 @@ export default function Footer() {
             <h4>Explore</h4>
             <ul>
               <li><Link href="/">Home</Link></li>
+              <li><Link href="/about">About Us</Link></li>
               <li><Link href="/destinations">Countries</Link></li>
               <li><Link href="/services">Services</Link></li>
               <li><Link href="/visas">Visas</Link></li>
               <li><Link href="/blog">Blog</Link></li>
               <li><Link href="/test-prep">Test Prep &amp; Scholarships</Link></li>
-              <li><Link href="/about">About Us</Link></li>
               <li><Link href="/contact">Contact Us</Link></li>
             </ul>
           </div>
