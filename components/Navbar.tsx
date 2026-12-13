@@ -30,15 +30,20 @@ export default function Navbar() {
       <div className="topbar">
         <div className="container topbar-inner">
           <div className="topbar-left">
-            <span>
+            <span className="topbar-address">
               <strong>Hyderabad Office:</strong> 4th Floor, 403, Nagajyothi Residency, Dharam Karam Road, Ameerpet
+            </span>
+            <span className="topbar-mobile-city">
+              <strong>Ameerpet, Hyderabad</strong>
             </span>
           </div>
           <div className="topbar-right">
             <span>
-              Call: <strong>+91 91601 61616</strong> | <strong>+91 89773 72777</strong>
+              Call:{" "}
+              <a href="tel:+919160161616"><strong>+91 91601 61616</strong></a>
+              <span className="topbar-alt-phone"> | <a href="tel:+918977372777"><strong>+91 89773 72777</strong></a></span>
             </span>
-            <span>Mon–Sat: 10:00 AM – 7:00 PM</span>
+            <span className="topbar-hours">Mon–Sat: 10:00 AM – 7:00 PM</span>
           </div>
         </div>
       </div>

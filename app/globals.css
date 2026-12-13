@@ -220,6 +220,7 @@ button {
 }
 
 .topbar span strong { color: var(--secondary); }
+.topbar-mobile-city { display: none; }
 
 .navbar {
   position: sticky;
@@ -634,7 +635,7 @@ tr:hover td { background: rgba(247, 245, 240, 0.6); }
 .toast {
   position: fixed;
   bottom: 24px;
-  right: 24px;
+  left: 24px;
   background: var(--primary);
   color: #FFFFFF;
   border-left: 4px solid var(--secondary);
@@ -645,19 +646,98 @@ tr:hover td { background: rgba(247, 245, 240, 0.6); }
   max-width: 380px;
 }
 
+/* Floating WhatsApp & Back-to-Top Buttons */
+.floating-actions {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 1500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.fab-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 24px rgba(16, 44, 59, 0.24);
+  transition: var(--transition);
+}
+
+.fab-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+}
+
+.fab-whatsapp {
+  background: #25D366;
+  color: #FFFFFF;
+}
+
+.fab-whatsapp:hover {
+  background: #1EBE5B;
+}
+
+.fab-top {
+  background: var(--primary);
+  color: var(--secondary);
+  border: 1.5px solid var(--secondary);
+  width: 44px;
+  height: 44px;
+}
+
+.fab-top:hover {
+  background: var(--secondary);
+  color: #FFFFFF;
+}
+
 @media (max-width: 1024px) {
   .hero-grid, .grid-4, .footer-grid { grid-template-columns: repeat(2, 1fr); }
   .hero-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 768px) {
+  .topbar {
+    padding: 7px 0;
+    font-size: 0.76rem;
+  }
+  .topbar-inner {
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .topbar-address,
+  .topbar-hours,
+  .topbar-alt-phone {
+    display: none;
+  }
+  .topbar-mobile-city {
+    display: inline;
+  }
+  .nav-inner {
+    height: 66px;
+  }
+  .brand-logo {
+    height: 44px;
+  }
+  .hero {
+    padding: 44px 0 60px;
+  }
+  .hero h1 {
+    font-size: 2.15rem;
+  }
+  .hero-lead {
+    font-size: 0.98rem;
+  }
   .nav-links, .nav-cta .btn { display: none; }
   .mobile-toggle { display: flex; }
   .nav-links.open {
     display: flex;
     flex-direction: column;
     position: absolute;
-    top: 78px;
+    top: 66px;
     left: 0;
     right: 0;
     background: var(--surface);
@@ -670,4 +750,8 @@ tr:hover td { background: rgba(247, 245, 240, 0.6); }
   .grid-2, .grid-3, .grid-4, .hero-stats, .form-row, .footer-grid { grid-template-columns: 1fr; }
   .section { padding: 60px 0; }
   .cta-banner { padding: 36px 24px; }
+  .floating-actions {
+    right: 16px;
+    bottom: 16px;
+  }
 }
