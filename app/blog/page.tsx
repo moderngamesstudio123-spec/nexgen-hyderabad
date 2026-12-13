@@ -76,7 +76,7 @@ export default function BlogPage() {
     <>
       <section
         className="page-banner"
-        style={{ "--banner-img": "url('/images/header-destinations.jpg')" } as React.CSSProperties}
+        style={{ "--banner-img": "url('/images/dest-ireland.jpg')" } as React.CSSProperties}
       >
         <div className="container">
           <div className="breadcrumb">

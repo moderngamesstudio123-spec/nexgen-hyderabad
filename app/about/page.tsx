@@ -19,7 +19,7 @@ export default function AboutPage() {
     <>
       <section
         className="page-banner"
-        style={{ "--banner-img": "url('/images/hero-banner.jpg')" } as React.CSSProperties}
+        style={{ "--banner-img": "url('/images/dest-global.jpg')" } as React.CSSProperties}
       >
         <div className="container">
           <div className="breadcrumb">

@@ -68,8 +68,8 @@ export default function VisaChecklist() {
 
       <div className="result-panel">
         <img
-          src="/images/header-services.jpg"
-          alt="NexGen Visa & Document Advisory Lounge"
+          src="/images/header-visas.jpg"
+          alt="NexGen Visa & Document Advisory"
           className="card-media"
         />
         <h4 style={{ marginBottom: "14px" }}>Required Visa Documentation</h4>

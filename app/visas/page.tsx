@@ -20,7 +20,7 @@ export default function VisasPage() {
     <>
       <section
         className="page-banner"
-        style={{ "--banner-img": "url('/images/header-services.jpg')" } as React.CSSProperties}
+        style={{ "--banner-img": "url('/images/header-visas.jpg')" } as React.CSSProperties}
       >
         <div className="container">
           <div className="breadcrumb">

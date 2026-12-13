@@ -19,7 +19,7 @@ export default function ContactPage() {
     <>
       <section
         className="page-banner"
-        style={{ "--banner-img": "url('/images/header-services.jpg')" } as React.CSSProperties}
+        style={{ "--banner-img": "url('/images/test-prep-lounge.jpg')" } as React.CSSProperties}
       >
         <div className="container">
           <div className="breadcrumb">
